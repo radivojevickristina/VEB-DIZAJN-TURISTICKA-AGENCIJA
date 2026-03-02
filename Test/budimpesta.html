@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Around the world - Budimpešta</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+  </head>
+
+  <body class="budimpesta">
+    <header class="bg-dark bg-blue text-white py-3">
+      <div class="container text-center">
+        <h1>Around the World</h1>
+      </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid firstMenu">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarTogglerDemo03"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="menu"></ul>
+        </div>
+
+        <div class="d-flex align-items-center ms-auto gap-2 nav-tools">
+          <div class="dropdown">
+            <button
+              class="btn btn-sm btn-outline-dark dropdown-toggle"
+              type="button"
+              id="langBtn"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <span id="langLabel">SR</span>
+            </button>
+            <ul
+              class="dropdown-menu dropdown-menu-end"
+              aria-labelledby="langBtn"
+            >
+              <li>
+                <a class="dropdown-item lang-choice" data-lang="sr" href="#"
+                  >Srpski</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item lang-choice" data-lang="en" href="#"
+                  >English</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <button
+            class="btn btn-sm btn-outline-dark"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span id="themeIcon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid secondMenu">
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav" id="grad"></ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="row tabela mb-4">
+      <div class="col-md-6 col-sm-12 prevoz">
+        <h3 class="lang-sr">Autobus</h3>
+        <h3 class="lang-en">Bus</h3>
+        <a href="#bus" class="btn">
+          <div class="lang-sr">BUDIMPEŠTA BUS 2025</div>
+          <div class="lang-en">BUDAPEST BUS 2025</div>
+          <div class="lang-sr">od 129$</div>
+          <div class="lang-en">from $129</div>
+        </a>
+      </div>
+
+      <div class="col-md-6 col-sm-12 prevoz">
+        <h3 class="lang-sr">Avion</h3>
+        <h3 class="lang-en">Flight</h3>
+        <a href="#avio" class="btn">
+          <div class="lang-sr">BUDIMPEŠTA AVIO 2025</div>
+          <div class="lang-en">BUDAPEST FLIGHT 2025</div>
+          <div class="lang-sr">od 249$</div>
+          <div class="lang-en">from $249</div>
+        </a>
+      </div>
+    </div>
+
+    <div class="row slike">
+      <div class="col-md-3 col-sm-6 s">
+        <img
+          src="assets/img/cities/budimpesta/budimpesta-1.jpg"
+          alt="Budimpešta 1"
+        />
+      </div>
+      <div class="col-md-3 col-sm-6 s">
+        <img
+          src="assets/img/cities/budimpesta/budimpesta-2.jpg"
+          alt="Budimpešta 2"
+        />
+      </div>
+      <div class="col-md-3 col-sm-6 s">
+        <img
+          src="assets/img/cities/budimpesta/budimpesta-3.jpg"
+          alt="Budimpešta 3"
+        />
+      </div>
+      <div class="col-md-3 col-sm-6 s">
+        <img
+          src="assets/img/cities/budimpesta/budimpesta-4.jpg"
+          alt="Budimpešta 4"
+        />
+      </div>
+    </div>
+
+    <div class="t">
+      <div class="lang-sr">
+        Budimpešta, „Kraljica Dunava“, spoj je istorije i modernog ritma grada.
+        Budim i Pešta povezani su veličanstvenim mostovima, od kojih je
+        najpoznatiji Lančani most. Obilazak dvorca na Budimu, Parlamenta,
+        Citadele i termalnih banja (Sečenji, Geler) je must-do. Noću, grad nudi
+        fantastičan pogled sa rečnog krstarenja i bogatu gastro scenu od gulaša
+        do chimney cake-a.
+      </div>
+      <div class="lang-en">
+        Budapest, the “Queen of the Danube,” blends rich history with a modern
+        city vibe. Buda and Pest are linked by magnificent bridges, the most
+        famous being the Chain Bridge. Don’t miss Buda Castle, the Parliament,
+        the Citadel, and the thermal baths (Széchenyi, Gellért). At night, enjoy
+        stunning river-cruise views and a vibrant food scene—from goulash to
+        chimney cake.
+      </div>
+    </div>
+
+    <div class="linija"></div>
+
+    <div class="a" id="bus">
+      <h2 class="lang-sr"><strong>BUDIMPEŠTA BUS</strong></h2>
+      <h2 class="lang-en"><strong>BUDAPEST BUS</strong></h2>
+
+      <h3 class="crveno lang-sr">
+        LAST MINUTE <br />
+        POSLEDNJA PONUDA <br />
+        2 NOĆI SAMO 129$
+      </h3>
+      <h3 class="crveno lang-en">
+        LAST MINUTE <br />
+        FINAL OFFER <br />
+        2 NIGHTS ONLY $129
+      </h3>
+
+      <table class="table text-center">
+        <tr>
+          <th class="lang-sr">Polazak</th>
+          <th class="lang-en">Departure</th>
+          <th colspan="2" class="lang-sr">Datumi</th>
+          <th colspan="2" class="lang-en">Dates</th>
+        </tr>
+        <tr>
+          <th class="lang-sr">Cena po osobi</th>
+          <th class="lang-en">Price per person</th>
+          <th>01.08 - 03.08</th>
+          <th>15.08 - 17.08</th>
+        </tr>
+        <tr>
+          <td class="lang-sr">Jednosobna soba</td>
+          <td class="lang-en">Single room</td>
+          <td>150$</td>
+          <td>160$</td>
+        </tr>
+        <tr>
+          <td class="lang-sr">Dvosobna soba</td>
+          <td class="lang-en">Double room</td>
+          <td>139$</td>
+          <td>149$</td>
+        </tr>
+        <tr>
+          <td class="lang-sr">Trosobna soba</td>
+          <td class="lang-en">Triple room</td>
+          <td>129$</td>
+          <td>139$</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="a" id="avio">
+      <h2 class="lang-sr"><strong>BUDIMPEŠTA AVIO</strong></h2>
+      <h2 class="lang-en"><strong>BUDAPEST FLIGHT</strong></h2>
+
+      <table class="table text-center">
+        <tr>
+          <th class="lang-sr">Polazak</th>
+          <th class="lang-en">Departure</th>
+          <th colspan="2" class="lang-sr">Datumi</th>
+          <th colspan="2" class="lang-en">Dates</th>
+        </tr>
+        <tr>
+          <th class="lang-sr">Cena po osobi</th>
+          <th class="lang-en">Price per person</th>
+          <th>05.08 - 07.08</th>
+          <th>20.08 - 22.08</th>
+        </tr>
+        <tr>
+          <td class="lang-sr">Jednosobna soba</td>
+          <td class="lang-en">Single room</td>
+          <td>270$</td>
+          <td>290$</td>
+        </tr>
+        <tr>
+          <td class="lang-sr">Dvosobna soba</td>
+          <td class="lang-en">Double room</td>
+          <td>259$</td>
+          <td>279$</td>
+        </tr>
+        <tr>
+          <td class="lang-sr">Trosobna soba</td>
+          <td class="lang-en">Triple room</td>
+          <td>249$</td>
+          <td>269$</td>
+        </tr>
+      </table>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p>
+          &copy; 2025 , Radivojevic Kristina, Djordje Ostojic, Odsek za
+          softversko inzenjerstvo Elektrotehnicki fakultet Univerziteta u
+          Beogradu
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/skripta.js"></script>
+
+    <script>
+      (function () {
+        const html = document.documentElement;
+        const langLabel = document.getElementById("langLabel");
+        const savedLang = localStorage.getItem("lang") || "sr";
+        html.setAttribute("data-lang", savedLang);
+        if (langLabel) langLabel.textContent = savedLang.toUpperCase();
+
+        document.querySelectorAll(".lang-choice").forEach((a) => {
+          a.addEventListener("click", (e) => {
+            e.preventDefault();
+            const lang = a.dataset.lang || "sr";
+            html.setAttribute("data-lang", lang);
+            localStorage.setItem("lang", lang);
+            if (langLabel) langLabel.textContent = lang.toUpperCase();
+          });
+        });
+      })();
+    </script>
+    
+  </body>
+</html>

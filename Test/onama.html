@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Around the world - Kontakt</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+  </head>
+  <body class="kontakt">
+    <header class="bg-dark bg-blue text-white py-3">
+      <div class="container text-center">
+        <h1>Around the World</h1>
+      </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid firstMenu">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarTogglerDemo03"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="menu"></ul>
+        </div>
+
+        <div class="d-flex align-items-center ms-auto gap-2 nav-tools">
+          <div class="dropdown">
+            <button
+              class="btn btn-sm btn-outline-dark dropdown-toggle"
+              type="button"
+              id="langBtn"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <span id="langLabel">SR</span>
+            </button>
+            <ul
+              class="dropdown-menu dropdown-menu-end"
+              aria-labelledby="langBtn"
+            >
+              <li>
+                <a class="dropdown-item lang-choice" data-lang="sr" href="#"
+                  >Srpski</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item lang-choice" data-lang="en" href="#"
+                  >English</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <button
+            class="btn btn-sm btn-outline-dark"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span id="themeIcon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="linija"></div>
+
+    <section class="container my-4">
+      <h2 class="text-center">
+        <span class="lang-sr">Kontakt</span>
+        <span class="lang-en">Contact</span>
+      </h2>
+      <p class="text-center mb-4">
+        <span class="lang-sr">Tu smo za sva pitanja i rezervacije.</span>
+        <span class="lang-en">We’re here for any questions and bookings.</span>
+      </p>
+    </section>
+
+    <section class="container my-4">
+      <div class="row g-4">
+        <div class="col-12 col-lg-7">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h4 class="mb-3">
+                <span class="lang-sr">Pošaljite poruku</span>
+                <span class="lang-en">Send a message</span>
+              </h4>
+
+              <div id="porukaKontakt" class="mb-3"></div>
+
+              <form id="formKontakt" novalidate>
+                <div class="mb-3">
+                  <label for="kontaktIme" class="form-label">
+                    <span class="lang-sr">Ime i prezime</span>
+                    <span class="lang-en">Full name</span>
+                  </label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="kontaktIme"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="kontaktEmail" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="kontaktEmail"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="kontaktTelefon" class="form-label">
+                    <span class="lang-sr">Telefon (opciono)</span>
+                    <span class="lang-en">Phone (optional)</span>
+                  </label>
+                  <input type="tel" class="form-control" id="kontaktTelefon" />
+                </div>
+
+                <div class="mb-3">
+                  <label for="kontaktTema" class="form-label">
+                    <span class="lang-sr">Tema</span>
+                    <span class="lang-en">Subject</span>
+                  </label>
+                  <select id="kontaktTema" class="form-select" required>
+                    <option value="" class="lang-sr">Izaberite temu</option>
+                    <option value="" class="lang-en">Choose a subject</option>
+
+                    <option value="rezervacija" class="lang-sr">
+                      Rezervacija
+                    </option>
+                    <option value="rezervacija" class="lang-en">Booking</option>
+
+                    <option value="ponuda" class="lang-sr">
+                      Ponuda i cene
+                    </option>
+                    <option value="ponuda" class="lang-en">
+                      Deals & prices
+                    </option>
+
+                    <option value="podrska" class="lang-sr">Podrška</option>
+                    <option value="podrska" class="lang-en">Support</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="kontaktPoruka" class="form-label">
+                    <span class="lang-sr">Poruka</span>
+                    <span class="lang-en">Message</span>
+                  </label>
+                  <textarea
+                    id="kontaktPoruka"
+                    class="form-control"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-orange w-100">
+                  <span class="lang-sr">Pošalji</span>
+                  <span class="lang-en">Send</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-5">
+          <div class="card shadow-sm mb-4">
+            <div class="card-body">
+              <h5 class="mb-3">
+                <span class="lang-sr">Kontakt podaci</span>
+                <span class="lang-en">Contact details</span>
+              </h5>
+              <p class="mb-1">
+                <strong>Email:</strong>
+                <a href="mailto:info@aroundtheworld.com"
+                  >info@aroundtheworld.com</a
+                >
+              </p>
+              <p class="mb-3">
+                <strong>Tel:</strong>
+                <a href="tel:+381666475644">+381 66 64 756 44</a>
+              </p>
+
+              <h6 class="mb-2">
+                <span class="lang-sr">Radno vreme</span>
+                <span class="lang-en">Working hours</span>
+              </h6>
+              <p class="mb-0">
+                <span class="lang-sr">Pon–Pet: 09–17 • Sub: 10–14</span>
+                <span class="lang-en">Mon–Fri: 9am–5pm • Sat: 10am–2pm</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="mb-3">
+                <span class="lang-sr">Gde se nalazimo</span>
+                <span class="lang-en">Where we are</span>
+              </h5>
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11319.897449221527!2d20.40833213538659!3d44.82208693905556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a65656f78656f%3A0xfb37fb7eaade103b!2sInter%20Holidays%20-%20Travel%20Agency!5e0!3m2!1ssr!2srs!4v1760564548734!5m2!1ssr!2srs"
+                  width="600"
+                  height="450"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p>
+          &copy; 2025 , Radivojevic Kristina, Djordje Ostojic, Odsek za
+          softversko inzenjerstvo Elektrotehnicki fakultet Univerziteta u
+          Beogradu
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/skripta.js"></script>
+
+    <script>
+      (function () {
+        const html = document.documentElement;
+        const langLabel = document.getElementById("langLabel");
+        const savedLang = localStorage.getItem("lang") || "sr";
+        html.setAttribute("data-lang", savedLang);
+        if (langLabel) langLabel.textContent = savedLang.toUpperCase();
+
+        const placeholders = {
+          sr: {
+            kontaktIme: "Vaše ime i prezime",
+            kontaktEmail: "Vaš email",
+            kontaktTelefon: "Broj telefona",
+            kontaktPoruka: "Napišite poruku...",
+          },
+          en: {
+            kontaktIme: "Your full name",
+            kontaktEmail: "Your email",
+            kontaktTelefon: "Phone number",
+            kontaktPoruka: "Write your message...",
+          },
+        };
+
+        function setPlaceholders(lang) {
+          const dict = placeholders[lang] || placeholders.sr;
+          const ids = Object.keys(dict);
+          ids.forEach((id) => {
+            const el = document.getElementById(id);
+            if (el) el.placeholder = dict[id];
+          });
+        }
+
+        setPlaceholders(savedLang);
+
+        document.querySelectorAll(".lang-choice").forEach((a) => {
+          a.addEventListener("click", (e) => {
+            e.preventDefault();
+            const lang = a.dataset.lang || "sr";
+            html.setAttribute("data-lang", lang);
+            localStorage.setItem("lang", lang);
+            if (langLabel) langLabel.textContent = lang.toUpperCase();
+            setPlaceholders(lang);
+          });
+        });
+
+        const form = document.getElementById("formKontakt");
+        if (form) {
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            if (!form.checkValidity()) {
+              form.classList.add("was-validated");
+              return;
+            }
+            const msg = document.getElementById("porukaKontakt");
+            if (msg) {
+              msg.innerHTML =
+                html.getAttribute("data-lang") === "en"
+                  ? '<div class="alert alert-success">Thank you! Your message has been sent.</div>'
+                  : '<div class="alert alert-success">Hvala! Vaša poruka je poslata.</div>';
+            }
+            form.reset();
+            setPlaceholders(html.getAttribute("data-lang") || "sr");
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

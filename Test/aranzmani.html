@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Around the world - Aranžmani</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+  </head>
+  <body class="aranzmani">
+    <header class="bg-dark bg-blue text-white py-3">
+      <div class="container text-center">
+        <h1>Around the World</h1>
+      </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid firstMenu">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarTogglerDemo03"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav me-auto mb-0" id="menu"></ul>
+        </div>
+
+        <div class="d-flex align-items-center ms-auto gap-2 nav-tools">
+          <div class="dropdown">
+            <button
+              class="btn btn-sm btn-outline-dark dropdown-toggle"
+              type="button"
+              id="langBtn"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <span id="langLabel">SR</span>
+            </button>
+            <ul
+              class="dropdown-menu dropdown-menu-end"
+              aria-labelledby="langBtn"
+            >
+              <li>
+                <a class="dropdown-item lang-choice" data-lang="sr" href="#"
+                  >Srpski</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item lang-choice" data-lang="en" href="#"
+                  >English</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <button
+            class="btn btn-sm btn-outline-dark"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            <span id="themeIcon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid secondMenu">
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav mb-0" id="grad"></ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="aranzmaniSlika">
+      <section class="container">
+        <h1 class="text-center mb-4">
+          <span class="lang-sr">Naši aranžmani</span>
+          <span class="lang-en">Our Packages</span>
+        </h1>
+
+        <p class="lang-sr">
+          Bilo da maštaš o letovanju na suncem okupanim plažama, šetnji kroz
+          istorijske evropske gradove ili zimskom odmoru na planini — kod nas
+          ćeš pronaći savršeno putovanje. Naši aranžmani uključuju smeštaj,
+          prevoz, organizovane izlete i podršku 24/7.
+        </p>
+        <p class="lang-en">
+          Whether you dream of sun-soaked beaches, strolling through historic
+          European cities, or a cozy winter getaway — here you’ll find the
+          perfect trip. Our packages include accommodation, transportation,
+          organized excursions, and 24/7 support.
+        </p>
+
+        <h2 class="mt-4">
+          <span class="lang-sr">Popularne destinacije</span>
+          <span class="lang-en">Popular Destinations</span>
+        </h2>
+        <ul>
+          <li class="lang-sr">
+            <strong>Antalija</strong> — letovanje u Turskoj, all inclusive
+            aranžmani, plaže i luksuzni hoteli
+          </li>
+          <li class="lang-en">
+            <strong>Antalya</strong> — summer in Turkey, all-inclusive packages,
+            beaches and luxury hotels
+          </li>
+
+          <li class="lang-sr">
+            <strong>Budimpešta</strong> — city break uz Dunav, panorama,
+            istorija i kupanje u termalnim banjama
+          </li>
+          <li class="lang-en">
+            <strong>Budapest</strong> — city break on the Danube, historic
+            sights and relaxing thermal baths
+          </li>
+
+          <li class="lang-sr">
+            <strong>Kipar</strong> — azurno more i opuštanje na suncu, savršeno
+            za letnji odmor
+          </li>
+          <li class="lang-en">
+            <strong>Cyprus</strong> — turquoise sea and sunny relaxation, ideal
+            for a summer holiday
+          </li>
+
+          <li class="lang-sr">
+            <strong>Prag</strong> — bajkoviti grad tornjeva, bogate istorije i
+            noćnog života
+          </li>
+          <li class="lang-en">
+            <strong>Prague</strong> — fairytale city of towers, rich history and
+            lively nightlife
+          </li>
+
+          <li class="lang-sr">
+            <strong>Malta</strong> — ostrvo sunca i istorije, savršena
+            kombinacija kulture i mora
+          </li>
+          <li class="lang-en">
+            <strong>Malta</strong> — island of sun and history, perfect blend of
+            culture and sea
+          </li>
+        </ul>
+
+        <p class="mt-3">
+          <span class="lang-sr">
+            Želiš ponudu po svojoj meri? Kontaktiraj nas preko stranice
+          </span>
+          <span class="lang-en">
+            Looking for a personalized offer? Contact us on the
+          </span>
+          <a href="kontakt.html" class="lang-sr">Kontakt</a>
+          <a href="kontakt.html" class="lang-en">Contact</a>
+          <span class="lang-sr">stranici.</span>
+          <span class="lang-en">page.</span>
+        </p>
+      </section>
+    </div>
+
+
+    <div class="container my-5" id="rezervacija">
+      <h2 class="text-center mb-4">
+        <span class="lang-sr">Rezerviši svoj aranžman</span>
+        <span class="lang-en">Book your package</span>
+      </h2>
+
+      <form id="formaRezervacija" class="mx-auto" style="max-width: 600px">
+        <div id="porukaRezervacija" class="mt-3"></div>
+
+        <div class="mb-3">
+          <label for="imePrezime" class="form-label">
+            <span class="lang-sr">Ime i prezime</span>
+            <span class="lang-en">Full name</span>
+          </label>
+          <input type="text" class="form-control" id="imePrezime" required />
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required />
+        </div>
+
+        <div class="mb-3">
+          <label for="destinacija" class="form-label">
+            <span class="lang-sr">Destinacija</span>
+            <span class="lang-en">Destination</span>
+          </label>
+          <select class="form-select" id="destinacija" required>
+            <option value="" id="optDestPlaceholder">
+            </option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="tipPrevoza" class="form-label">
+            <span class="lang-sr">Prevoz</span>
+            <span class="lang-en">Transfer type</span>
+          </label>
+          <select class="form-select" id="tipPrevoza" required>
+            
+          </select>
+        </div>
+
+
+        <div class="mb-3">
+          <label for="tipSobe" class="form-label">
+            <span class="lang-sr">Tip aranžmana</span>
+            <span class="lang-en">Package type</span>
+          </label>
+          <select class="form-select" id="tipSobe" required>
+
+          </select>
+        </div>
+
+
+        <div class="mb-3">
+          <label for="datum" class="form-label">
+            <span class="lang-sr">Datum polaska</span>
+            <span class="lang-en">Departure date</span>
+          </label>
+          <select class="form-select" id="datum" required>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-orange w-100" id="rezervisiBtn">
+          <span class="lang-sr">Rezerviši</span>
+          <span class="lang-en">Book now</span>
+        </button>
+      </form>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+      <div class="container text-center">
+        <p>
+          &copy; 2025 , Radivojevic Kristina, Djordje Ostojic, Odsek za
+          softversko inzenjerstvo Elektrotehnicki fakultet Univerziteta u
+          Beogradu
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/skripta.js"></script>
+
+    <script>
+      (function () {
+        const html = document.documentElement;
+        const langLabel = document.getElementById("langLabel");
+
+        function applySelectPlaceholders(lang) {
+          //const dict = placeholders()[lang] || placeholders().sr;
+          const optDest = document.getElementById("optDestPlaceholder");
+          const optTip = document.getElementById("optTipPlaceholder");
+          const optDatum = document.getElementById("optDatumPlaceholder");
+          if (optDest) optDest.textContent = dict.destinacija;
+          if (optTip) optTip.textContent = dict.tip;
+          if (optDatum) optDatum.textContent = dict.datum;
+        }
+
+        const savedLang = localStorage.getItem("lang") || "sr";
+        html.setAttribute("data-lang", savedLang);
+        if (langLabel) langLabel.textContent = savedLang.toUpperCase();
+        window.addEventListener("load", () =>
+          applySelectPlaceholders(savedLang)
+        );
+
+        document.querySelectorAll(".lang-choice").forEach((a) => {
+          a.addEventListener("click", (e) => {
+            e.preventDefault();
+            const lang = a.dataset.lang || "sr";
+            html.setAttribute("data-lang", lang);
+            localStorage.setItem("lang", lang);
+            if (langLabel) langLabel.textContent = lang.toUpperCase();
+            applySelectPlaceholders(lang);
+          });
+        });
+      })();
+    </script>
+
+
+  </body>
+</html>
