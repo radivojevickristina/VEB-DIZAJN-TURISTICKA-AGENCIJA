@@ -1,64 +1,53 @@
-# Around the World — Travel Agency Website
+# 🌍 Around the World — Travel Agency Website
 
-A multi-page travel agency website created as an academic web design project. Visitors can explore travel destinations, browse holiday packages, view photo galleries, and interact with client-side booking features.
+A multi-page, responsive travel agency website built with plain **HTML, CSS, and JavaScript**. Visitors can explore destinations, browse holiday packages, view photo galleries, and try a client-side booking form.
 
-## Tech stack
+Built for the *Web Design* course at the University of Belgrade, School of Electrical Engineering.
 
-- **HTML5** — semantic page structure
-- **CSS3** — layout, styling, and responsive presentation
-- **JavaScript** — interactions, form behavior, and browser-based state
-- **localStorage** — saving selected user preferences and booking-related information locally
+<!-- TODO: after enabling GitHub Pages, add: **Live site:** https://radivojevickristina.github.io/VEB-DIZAJN-TURISTICKA-AGENCIJA/Test/ -->
 
 ## Features
 
-- Homepage introducing the travel agency
-- Travel packages and destination-specific pages
-- Destinations including Istanbul, Antalya, Budapest, Prague, Malta, Cyprus, Kranjska Gora, and Madonna di Campiglio
-- Photo gallery, About Us, and Contact pages
-- Booking interface with destination, date, room type, transport, and price-related selections
-- Booking/account page for reviewing locally stored information
-- Serbian and English page text/translation logic
-- Saved appearance/theme preferences
+- Homepage, packages, gallery, about us, and contact pages
+- Destination pages: Istanbul, Antalya, Budapest, Prague, Malta, Cyprus, Kranjska Gora, Madonna di Campiglio, and more
+- Booking form with destination, dates, room type, and transport. The price is calculated as you choose.
+- "My bookings" page that reads data saved in `localStorage`
+- Serbian / English language switch
+- Light and dark theme, remembered between visits
+- Responsive layout for mobile and desktop
 
-## Repository structure
+## Tech stack
+
+HTML5 · CSS3 · Bootstrap · JavaScript (DOM manipulation, `localStorage`)
+
+## Structure
 
 ```text
 Test/
 ├── index.html          # Homepage
 ├── aranzmani.html      # Packages and booking form
+├── nalog.html          # Saved bookings
 ├── galerija.html       # Gallery
-├── nalog.html          # Booking/account view
-├── kontakt.html        # Contact
 ├── onama.html          # About us
-├── istanbul.html       # Destination pages
-├── antalija.html
-├── budimpesta.html
-├── ...
+├── kontakt.html        # Contact
+├── <destination>.html  # Destination pages
 └── assets/
     ├── css/style.css
     ├── js/skripta.js
-    └── img/             # Destination and layout images
+    └── img/
 ```
 
-## Run locally
+## Running locally
 
-This is a static frontend project; no server-side framework or database setup is included.
-
-1. Download or clone the repository.
-2. Open `Test/index.html` in a modern web browser.
-3. Alternatively, start a local development server from the `Test` folder:
+No build step is needed. Open `Test/index.html` in a browser, or start a local server:
 
 ```bash
 cd Test
-python -m http.server 8000
+python -m http.server 8000     # http://localhost:8000
 ```
 
-Then visit `http://localhost:8000`.
+> This is a front-end demo. Bookings are stored only in your browser; nothing is sent to a server.
 
-## How the booking demo works
+## Author
 
-JavaScript manages the booking form selections and browser-side information. **This is a client-side demonstration, not a live reservation service**: the archive does not contain a backend API, payment gateway, or database-driven reservation system. Browser storage is not suitable for storing sensitive personal or payment information.
-
-## Notes
-
-The project demonstrates multi-page navigation, responsive web design, interactive forms, JavaScript DOM manipulation, and browser storage. Before publishing, verify the rights to included destination photographs and optimize large image files for faster loading.
+**Kristina Radivojević** · [GitHub](https://github.com/radivojevickristina)
