@@ -1,53 +1,67 @@
-# 🌍 Around the World — Travel Agency Website
+# Around the World: Travel Agency Website
 
-A multi-page, responsive travel agency website built with plain **HTML, CSS, and JavaScript**. Visitors can explore destinations, browse holiday packages, view photo galleries, and try a client-side booking form.
+A website for a travel agency, made with HTML, CSS and JavaScript. It has a home page, holiday packages, a page for each destination, a photo gallery and a booking form.
 
-Built for the *Web Design* course at the University of Belgrade, School of Electrical Engineering.
+I made it for the Web Design course at the University of Belgrade, School of Electrical Engineering.
 
-<!-- TODO: after enabling GitHub Pages, add: **Live site:** https://radivojevickristina.github.io/VEB-DIZAJN-TURISTICKA-AGENCIJA/Test/ -->
+<!-- TODO: after you turn on GitHub Pages, add the link here -->
 
-## Features
+## What the website has
 
-- Homepage, packages, gallery, about us, and contact pages
-- Destination pages: Istanbul, Antalya, Budapest, Prague, Malta, Cyprus, Kranjska Gora, Madonna di Campiglio, and more
-- Booking form with destination, dates, room type, and transport. The price is calculated as you choose.
-- "My bookings" page that reads data saved in `localStorage`
-- Serbian / English language switch
-- Light and dark theme, remembered between visits
-- Responsive layout for mobile and desktop
+- home, packages, gallery, about us and contact pages
+- destination pages: Istanbul, Antalya, Budapest, Prague, Malta, Cyprus, Kranjska Gora, Madonna di Campiglio and others
+- a booking form where you choose the destination, dates, room type and transport. The price updates while you choose.
+- a "my bookings" page that shows the bookings saved in the browser (`localStorage`)
+- switching between Serbian and English
+- light and dark theme, which the browser remembers
+- a layout that works on phones and on computers (Bootstrap)
 
-## Tech stack
+There is no server, so bookings are saved only in your browser and are not sent anywhere.
 
-HTML5 · CSS3 · Bootstrap · JavaScript (DOM manipulation, `localStorage`)
+## Technologies
 
-## Structure
+HTML, CSS, Bootstrap, JavaScript
+
+## Project structure
 
 ```text
 Test/
-├── index.html          # Homepage
-├── aranzmani.html      # Packages and booking form
-├── nalog.html          # Saved bookings
-├── galerija.html       # Gallery
-├── onama.html          # About us
-├── kontakt.html        # Contact
-├── <destination>.html  # Destination pages
-└── assets/
-    ├── css/style.css
-    ├── js/skripta.js
-    └── img/
+  index.html          home page
+  aranzmani.html      packages and booking form
+  nalog.html          saved bookings
+  galerija.html       gallery
+  onama.html          about us
+  kontakt.html        contact
+  istanbul.html ...   one page for each destination
+  assets/
+    css/style.css
+    js/skripta.js
+    img/
 ```
 
-## Running locally
+## How to run it
 
-No build step is needed. Open `Test/index.html` in a browser, or start a local server:
+The website doesn't need to be installed or built.
+
+**Option 1: open the file**
+
+1. Download the project: on GitHub, click *Code → Download ZIP* and unpack it. If you use git, run `git clone https://github.com/radivojevickristina/VEB-DIZAJN-TURISTICKA-AGENCIJA.git` instead.
+2. Open the `Test` folder.
+3. Double-click `index.html`. The website opens in your browser.
+
+**Option 2: a local server**
+
+Some browsers limit `localStorage` for files opened directly from disk. If saving bookings doesn't work, start a small local server. In the project folder, run:
 
 ```bash
 cd Test
-python -m http.server 8000     # http://localhost:8000
+python -m http.server 8000
 ```
 
-> This is a front-end demo. Bookings are stored only in your browser; nothing is sent to a server.
+Then open **http://localhost:8000**. This needs Python installed.
+
+In VS Code, the *Live Server* extension does the same: right-click `index.html` and choose *Open with Live Server*.
 
 ## Author
 
-**Kristina Radivojević** · [GitHub](https://github.com/radivojevickristina)
+Kristina Radivojević, https://github.com/radivojevickristina
